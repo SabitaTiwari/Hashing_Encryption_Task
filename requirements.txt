@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+bcrypt
+cryptography
+pydantic[email]
+pydantic-settings
+python-dotenv
+alembic
